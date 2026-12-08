@@ -1,10 +1,10 @@
 // ============================================================
 // GENERADO AUTOMÁTICAMENTE DESDE GOOGLE SHEETS
 // NO EDITAR MANUALMENTE — usar el Sheet
-// Última sincronización: 30/11/2026, 11:55:15
+// Última sincronización: 8/12/2026, 12:19:22
 // ============================================================
 
-export const MES_ACTUALIZACION = "noviembre de 2026"
+export const MES_ACTUALIZACION = "diciembre de 2026"
 
 export const DESCUENTOS_NAFTA = [
   {
