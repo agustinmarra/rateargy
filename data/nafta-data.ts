@@ -1,7 +1,7 @@
 // ============================================================
 // GENERADO AUTOMÁTICAMENTE DESDE GOOGLE SHEETS
 // NO EDITAR MANUALMENTE — usar el Sheet
-// Última sincronización: 21/12/2026, 08:03:34
+// Última sincronización: 28/12/2026, 09:21:47
 // ============================================================
 
 export const MES_ACTUALIZACION = "diciembre de 2026"
